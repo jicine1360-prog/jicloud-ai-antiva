@@ -68,7 +68,7 @@ Rebuild the checksums and a release manifest after any build:
 
 ```bash
 ./scripts/make-checksums.sh dist/linux
-python3 scripts/make-manifest.py dist 0.1.0   # writes dist/release-manifest.json
+python3 scripts/make-manifest.py dist 0.1.1   # writes dist/release-manifest.json
 ```
 
 ### CI builds
@@ -200,7 +200,7 @@ never changes host networking.
 ## Current scope
 
 - SHA-256 integrity fingerprint
-- SafeTensors, GGUF, and TFLite header validation
+- SafeTensors, GGUF, ONNX, and TFLite header validation
 - SHA-256 threat-intelligence block list (`--threat-feed`; JSONL or JSON array
   of `{"sha256": "...", "reason": "..."}` records). Listed artifacts are
   blocked and quarantined even if the static checks are otherwise clean.

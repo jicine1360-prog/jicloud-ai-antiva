@@ -1,0 +1,42 @@
+name: Bug report
+description: Report incorrect scan behavior or a crash
+body:
+  - type: markdown
+    attributes:
+      text: |
+        Do not upload suspicious model files here. Describe the format and
+        relevant header bytes instead.
+  - type: input
+    id: version
+    attributes:
+      label: Antiva version
+      description: e.g. 0.1.1 (from `ai-model-scan --version` or pyproject.toml)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      description: e.g. Ubuntu 24.04, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command run
+      description: The exact scan/guard command you used
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the JSON report (redacted) if available
+    validations:
+      required: true

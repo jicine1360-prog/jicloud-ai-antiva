@@ -1,0 +1,6 @@
+
+[build]
+pyinstaller>=6.0
+
+[test]
+pytest>=8.0
