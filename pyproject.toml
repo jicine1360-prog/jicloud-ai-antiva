@@ -5,8 +5,23 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ai-antivirus"
 version = "0.1.1"
-description = "JICloud AI Antiva model and host security guard"
+description = "Zero-deserialization security scanner for AI model files: integrity hashing, format header validation, ZIP metadata triage, and machine-readable risk reports."
+readme = "README.md"
 requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "JICloud"}]
+keywords = ["ai-safety", "model-security", "safetensors", "supply-chain-security", "static-analysis", "malware-analysis"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = []
 
 [project.optional-dependencies]
 build = ["pyinstaller>=6.0"]

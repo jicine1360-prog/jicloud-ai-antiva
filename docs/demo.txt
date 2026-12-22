@@ -1,0 +1,14 @@
+$ pip install ai-antivirus
+
+$ ai-model-scan demo/good.safetensors
+path: demo/good.safetensors
+status: clean
+format: safetensors
+sha256: 2045970a5c156c32357371287f2760348c97a242dde5812ff5730334e53e0b11
+
+$ ai-model-scan demo/suspicious.pt
+path: demo/suspicious.pt
+status: review
+format: pt
+sha256: 6d972df38f84d8dcf2c5e96f72b88fa4b4d4c8f88a663f23ada4583556082b44
+[medium] pickle_framed_artifact: Artifact is a pickle stream; loading it can execute arbitrary code. (pickle protocol 4)
